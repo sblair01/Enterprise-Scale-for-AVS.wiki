@@ -1,4 +1,4 @@
-# Azure landing zones User Guide
+# Azure Landing Zones for AVS User Guide
 
 > **NOTE:** _Enterprise-Scale is now Azure landing zones_
 
