@@ -22,7 +22,7 @@
     * [AVS Monitoring Portal UI]()
     * [AVS Service Health](../blob/main/BrownField/Monitoring/AVS-Service-Health/readme.md)
 * Storage
-    * [Connect AVS to an ANF datastore]()
+    * [Connect AVS to an ANF datastore](../tree/main/BrownField/Storage/AVS-to-ANFdatastore-NewVNet)
 * Networking
     * Deployment Guides
         * [Connect two AVS Private Clouds in different regions with Global Reach](../blob/main/BrownField/Networking/AVS-to-AVS-CrossRegion-GlobalReach/readme.md)
