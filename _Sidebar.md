@@ -27,7 +27,7 @@
         * [Guidelines for establishing Connectivity - Multi Region](../blob/main/BrownField/Networking/Concepts/Connectivity-Multi-region/dual-region-hub-spoke.md)
 
 * Deploying AVS Landing Zone Automation
-    * [Bicep](../blob/main/Enterprise-Scale-for-AVS/DevOps/readme.md)
-    * [Terraform](../blob/main/Enterprise-Scale-for-AVS/terraform/readme.md)
+    * [Bicep](../blob/main/DevOps/readme.md)
+    * [Terraform](../blob/main/terraform/readme.md)
 
 
