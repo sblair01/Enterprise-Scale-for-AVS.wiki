@@ -8,10 +8,15 @@
     * [GreenField Lite - Create a new AVS SDDC](../blob/main/AVS-Landing-Zone/GreenField%20Lite/readme.md)
     * [GreenField - Create and Integrate a new Azure environment and AVS SDDC ](../blob/main/AVS-Landing-Zone/GreenField/readme.md)
     * [Create an AVS Private Cloud and integrate with an existing Azure environment](../tree/main/BrownField/PrivateCloud)
-* [Add-Ins & Brownfield Deployments for existing environments](../blob/main/BrownField/readme.md)    
-    * [SRM](../blob/main/BrownField/Addons/SRM/readme.md)
-    * [HCX](../blob/main/BrownField/Addons/HCX/)
-    * [Customer Usage Atrribution - CUAID](../blob/main/BrownField/Addons/CUAID/readme.md)
+* [Add-Ins & Brownfield Deployments for existing environments](../blob/main/BrownField/readme.md)
+    * Brownfield Deployments
+       * [Configure connectivity to On-Prem with Global Reach](../tree/main/BrownField/Networking/AVS-to-OnPremises-ExpressRoute-GlobalReach)
+       * [Connect AVS to an existing VNET](../tree/main/BrownField/Networking/AVS-to-VNet-ExistingVNet)
+       * [Connect AVS to an existing VNET](../tree/main/BrownField/Networking/AVS-to-VNet-NewVNet)
+    * Add-Ins    
+       * [SRM](../blob/main/BrownField/Addons/SRM/readme.md)
+       * [HCX](../blob/main/BrownField/Addons/HCX/)
+       * [Customer Usage Atrribution - CUAID](../blob/main/BrownField/Addons/CUAID/readme.md)
 * Monitoring
     * [AVS-Dashboards]
     * [AVS Monitoring Portal UI]()
