@@ -15,6 +15,8 @@
     * [AVS-Dashboards]
     * [AVS Monitoring Portal UI]()
     * [AVS Service Health](../blob/main/BrownField/Monitoring/AVS-Service-Health/readme.md)
+*Storage
+    * [Connect AVS to an ANF datastore]()
 * Networking
     * Deployment Guides
         * [Connect two AVS Private Clouds in different regions with Global Reach](../blob/main/BrownField/Networking/AVS-to-AVS-CrossRegion-GlobalReach/readme.md)
@@ -23,5 +25,9 @@
     * Concepts
         * [Guidelines for establishing Connectivity - Single Region](../blob/main/BrownField/Networking/Concepts/Connectivity-Single-region/Connectivity-Options-SingleRegion.md)
         * [Guidelines for establishing Connectivity - Multi Region](../blob/main/BrownField/Networking/Concepts/Connectivity-Multi-region/dual-region-hub-spoke.md)
+
+* Deploying AVS Landing Zone Automation
+    * [Bicep](../blob/main/Enterprise-Scale-for-AVS/DevOps/readme.md)
+    * [Terraform](../blob/main/Enterprise-Scale-for-AVS/terraform/readme.md)
 
 
