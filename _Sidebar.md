@@ -11,7 +11,7 @@
 * [Add-Ins & Brownfield Deployments for existing environments](../blob/main/BrownField/readme.md)
     * Brownfield Deployments
        * [Configure connectivity to On-Prem with Global Reach](../tree/main/BrownField/Networking/AVS-to-OnPremises-ExpressRoute-GlobalReach)
-       * [Connect AVS to an existing VNET](../tree/main/BrownField/Networking/AVS-to-VNet-ExistingVNet)
+       * [Connect AVS to an existing Azure VNET](../tree/main/BrownField/Networking/AVS-to-VNet-ExistingVNet)
        * [Create Azure VNET and connect to AVS](../tree/main/BrownField/Networking/AVS-to-VNet-NewVNet)
     * Add-Ins    
        * [SRM](../blob/main/BrownField/Addons/SRM/readme.md)
