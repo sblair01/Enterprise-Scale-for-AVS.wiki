@@ -1,5 +1,5 @@
 # Docs Content
-* [Enterprise Scale For AVS](../Enterprise-Scale-for-AVS/README.md)
+* [Enterprise Scale For AVS](../main/tree/Enterprise-Scale-for-AVS/README.md)
     * [Getting Started](./../GettingStarted.md)
     * [Raise An Issue](../SUPPORT.md)
     * [Code of Conduct](../CODE_OF_CONDUCT.md)
