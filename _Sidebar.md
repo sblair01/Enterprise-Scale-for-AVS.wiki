@@ -7,6 +7,7 @@
 * Deploying Enterprise Scale
     * [GreenField](../blob/main/AVS-Landing-Zone/GreenField/readme.md)
     * [GreenField Lite - Quick Guide](../blob/main/AVS-Landing-Zone/GreenField%20Lite/readme.md)
+    * [Create an AVS Private Cloud and integrate with an existing Azure environment](../tree/main/BrownField/PrivateCloud)
 * [Add-Ins & Brownfield Deployments for existing environments](../blob/main/BrownField/readme.md)    
     * [SRM](../blob/main/BrownField/Addons/SRM/readme.md)
     * [HCX](../blob/main/BrownField/Addons/HCX/)
