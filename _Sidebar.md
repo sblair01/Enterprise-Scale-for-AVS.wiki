@@ -23,9 +23,13 @@
         * [Connect two AVS Private Clouds in different regions with Global Reach](../blob/main/BrownField/Networking/AVS-to-AVS-CrossRegion-GlobalReach/readme.md)
         * [Connect two AVS Private Clouds in the same region](../blob/main/BrownField/Networking/AVS-to-AVS-SameRegion/readme.md)
         * [Connect AVS to On-Premises with Global Reach](../blob/main/BrownField/Networking/AVS-to-OnPremises-ExpressRoute-GlobalReach/readme.md)
-    * Concepts
+    * Architecture Guidance
         * [Guidelines for establishing Connectivity - Single Region](../blob/main/BrownField/Networking/Concepts/Connectivity-Single-region/Connectivity-Options-SingleRegion.md)
         * [Guidelines for establishing Connectivity - Multi Region](../blob/main/BrownField/Networking/Concepts/Connectivity-Multi-region/dual-region-hub-spoke.md)
+        * How To Guides
+            * [Integrating an AVS SDDC with Hub VNET in Azure](blob/main/BrownField/Networking/Step-By-Step-Guides/Implementing%20internet%20connectivity%20for%20AVS%20with%20Azure%20NVAs/readme.md)
+            * [Integrating an AVS SDDC with Secured Virtual WAN Hub](blob/main/BrownField/Networking/Step-By-Step-Guides/Scenario-1/readme.md)
+   
 
 * Deploying AVS Landing Zone Automation
     * [Bicep](../blob/main/DevOps/readme.md)
