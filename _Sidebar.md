@@ -21,7 +21,7 @@
     * [AVS-Dashboards]
     * [AVS Monitoring Portal UI]()
     * [AVS Service Health](../blob/main/BrownField/Monitoring/AVS-Service-Health/readme.md)
-*Storage
+* Storage
     * [Connect AVS to an ANF datastore]()
 * Networking
     * Deployment Guides
